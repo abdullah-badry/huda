@@ -1,0 +1,11 @@
+{
+  "versionCode": 15,
+  "versionName": "3.2.4",
+  "url": "https://abdullah-badry.github.io/huda/",
+  "apk": "https://abdullah-badry.github.io/huda/Huda.apk",
+  "notes": {
+    "ar": "هُدَىٰ 3.2.4 — موقع تحميل وتحديث جديد على GitHub بعد توقف الرابط القديم، مع روابط احتياطية حتى لا تنقطع التحديثات أبدًا. يشمل تحصين 3.2.3 (التطبيق يفتح دائمًا) وكل مميزات 3.2.0: مركز الأذان بصوت عبد الباسط عبد الصمد، إشعار الصلاة على النبي مفعّل مباشرة، ٥٢٣ ذكرًا ودعاءً، والكرة ٣٦٠ في الرئيسية. بياناتك محفوظة عند التحديث.",
+    "en": "HUDA 3.2.4 — new download/update site on GitHub after the old address stopped, with fallback mirrors so updates never get cut off. Includes the 3.2.3 launch hardening and all 3.2.0 features. Your data is preserved when updating."
+  },
+  "publishedAt": "2026-12-30"
+}

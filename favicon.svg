@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="85%">
+      <stop offset="0%" stop-color="#12654C"/><stop offset="45%" stop-color="#0A4634"/><stop offset="100%" stop-color="#04241A"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#F6E2A8"/><stop offset="38%" stop-color="#E9C97E"/>
+      <stop offset="72%" stop-color="#C9A24C"/><stop offset="100%" stop-color="#A87F33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="190" fill="url(#bg)"/>
+  <path d="M512 92 C 602 208, 802 266, 802 468 L802 932 L222 932 L222 468 C222 266, 422 208, 512 92 Z"
+        fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.92"/>
+  <path fill="url(#gold)" fill-rule="evenodd"
+        d="M268 512 a244 244 0 1 0 488 0 a244 244 0 1 0 -488 0
+           M368 420 a208 208 0 1 0 416 0 a208 208 0 1 0 -416 0"/>
+  <polygon points="672.0,232.0 690.6,277.0 735.6,258.4 717.0,303.4 762.0,322.0 717.0,340.6 735.6,385.6 690.6,367.0 672.0,412.0 653.4,367.0 608.4,385.6 627.0,340.6 582.0,322.0 627.0,303.4 608.4,258.4 653.4,277.0" fill="url(#gold)"/>
+  <circle cx="672" cy="322" r="22" fill="#0A4634"/>
+  <circle cx="672" cy="322" r="11" fill="url(#gold)"/>
+</svg>
